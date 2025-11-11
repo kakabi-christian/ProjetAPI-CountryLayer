@@ -1,0 +1,16 @@
+/* public/assets/css/style.css */
+:root{
+  --primary: #0b6ef6;
+  --accent: #ffb86b;
+  --bg-dark: #071029;
+  --card-radius: 12px;
+}
+
+/* Body handled by header classes (bg-dark/text-light or bg-light/text-dark) */
+.card { border-radius: 12px; overflow: hidden; }
+.card h5 { margin-bottom: 6px; }
+.card img { object-fit: cover; }
+
+/* Small animation */
+.card { transition: transform .18s ease, box-shadow .18s ease; }
+.card:hover { transform: translateY(-6px); box-shadow: 0 12px 30px rgba(2,6,23,0.6); }
